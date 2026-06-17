@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(jobs -l)",
+      "Bash(tail -50 ~/.zsh_history 2>/dev/null | tail -30)",
+      "Read(//Users/dianacherotin/**)",
+      "Bash(/opt/anaconda3/envs/ml_env/bin/python -c ' *)"
+    ]
+  }
+}
